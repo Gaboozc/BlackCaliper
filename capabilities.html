@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="Autonomous logistics AI workflows built on top of your existing ERP, WMS, and TMS: document reconciliation, dispatch triage, US-MX cross-border compliance, and freight billing audit.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlackCaliper — Capabilities</title>
+<meta name="theme-color" content="#09090B">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "BlackCaliper Autonomous Logistics Execution",
+  "provider": {"@type": "Organization", "name": "BlackCaliper", "url": "https://blackcaliper.com"},
+  "areaServed": ["US", "MX"],
+  "serviceType": "Logistics AI Workflow Automation",
+  "description": "Production autonomous execution layers on top of existing ERP, WMS, and TMS systems for document intake, dispatch triage, US-MX cross-border coordination, and freight billing audit."
+}
+</script>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html" aria-label="BlackCaliper Home"><img src="assets/lockup-dark.svg" alt="BlackCaliper" height="30"></a>
+    <div class="nav-right">
+      <nav class="nav-links" aria-label="Primary">
+        <a href="capabilities.html" aria-current="page" data-i18n="nav.cap">Capabilities</a>
+        <a href="how-it-works.html" data-i18n="nav.how">How It Works</a>
+        <a href="about.html" data-i18n="nav.about">About</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+      <a class="btn btn-nav btn-compact" href="audit.html" data-i18n="nav.cta">Audit</a>
+    </div>
+  </div>
+</header>
+<main>
+
+<section class="page-hero" style="--hero-img:url('assets/crossborder-freight.jpg')">
+  <div class="wrap">
+    <div class="page-hero-in">
+      <p class="eyebrow" data-i18n="ey">CAPABILITIES · WHAT WE BUILD</p>
+      <h1 data-i18n="h1">Autonomous execution built for live logistics workflows.</h1>
+      <p class="lead" data-i18n="sub">We automate the repetitive, high-stakes handoffs between your ERP, WMS, TMS, EDI portals, and daily emails—under deterministic rules and explicit human sign-off.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="audit.html" data-i18n="cta.primary">Request Audit</a>
+        <a class="btn btn-secondary" href="how-it-works.html" data-i18n="cta.secondary">See How It Works</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="border-top:0">
+  <div class="wrap">
+    <div class="filter-bar" role="group" aria-label="Filter capabilities">
+      <button class="fbtn" type="button" data-filter="all" aria-pressed="true" data-i18n="f.all">All Workflows (4)</button>
+      <button class="fbtn" type="button" data-filter="docs" aria-pressed="false" data-i18n="f.docs">01 · Documents</button>
+      <button class="fbtn" type="button" data-filter="dispatch" aria-pressed="false" data-i18n="f.disp">02 · Dispatch &amp; Exceptions</button>
+      <button class="fbtn" type="button" data-filter="border" aria-pressed="false" data-i18n="f.bord">03 · US–MX Cross-Border</button>
+      <button class="fbtn" type="button" data-filter="billing" aria-pressed="false" data-i18n="f.bill">04 · Billing Audit</button>
+    </div>
+
+    <div class="grid-2">
+      <article class="cap-deep" data-cat="docs">
+        <div class="cap-meta">
+          <span class="idx">01 / DOCUMENT INTAKE &amp; RECONCILIATION</span>
+          <div class="sys-tags"><span class="sys-tag">SAP</span><span class="sys-tag">NetSuite</span><span class="sys-tag">WMS</span><span class="sys-tag">PDF / Email</span></div>
+        </div>
+        <h2 data-i18n="c1.t">Stop re-keying POs, BOLs, and PODs by hand.</h2>
+        <p class="lead" data-i18n="c1.d">Every incoming purchase order, bill of lading, packing list, and signed proof of delivery is parsed, validated line-by-line against your existing records, and routed to your team only when numbers diverge.</p>
+        <dl class="spec-dl">
+          <div><dt data-i18n="lbl.in">Inputs</dt><dd data-i18n="c1.in">PDF attachments, scanned PODs, carrier emails, EDI 850/856</dd></div>
+          <div><dt data-i18n="lbl.rules">Deterministic Rules</dt><dd data-i18n="c1.ru">SKU, pallet count, gross weight, PO tolerance thresholds</dd></div>
+          <div><dt data-i18n="lbl.gate">Human Gate</dt><dd data-i18n="c1.ga">Any quantity or price mismatch pauses posting with side-by-side proof</dd></div>
+          <div><dt data-i18n="lbl.out">Output</dt><dd data-i18n="c1.out">Clean ERP/WMS update or structured discrepancy packet</dd></div>
+        </dl>
+      </article>
+
+      <article class="cap-deep" data-cat="dispatch">
+        <div class="cap-meta">
+          <span class="idx">02 / DISPATCH, TRACKING &amp; EXCEPTION TRIAGE</span>
+          <div class="sys-tags"><span class="sys-tag">TMS</span><span class="sys-tag">EDI 214</span><span class="sys-tag">Carrier Portals</span><span class="sys-tag">WhatsApp / Email</span></div>
+        </div>
+        <h2 data-i18n="c2.t">Catch detention and missed SLAs before they hit the invoice.</h2>
+        <p class="lead" data-i18n="c2.d">Continuous operational monitoring across carrier threads, portal status updates, and dock check-ins so dispatchers intervene on real exceptions instead of chasing routine status checks.</p>
+        <dl class="spec-dl">
+          <div><dt data-i18n="lbl.in">Inputs</dt><dd data-i18n="c2.in">Carrier portals, EDI 214 feeds, dispatch email &amp; WhatsApp threads</dd></div>
+          <div><dt data-i18n="lbl.rules">Deterministic Rules</dt><dd data-i18n="c2.ru">Free-time countdowns, appointment windows, priority SLA tiers</dd></div>
+          <div><dt data-i18n="lbl.gate">Human Gate</dt><dd data-i18n="c2.ga">Customer or carrier escalation drafts wait for dispatcher approval</dd></div>
+          <div><dt data-i18n="lbl.out">Output</dt><dd data-i18n="c2.out">Prioritized exception queue + timestamped audit log</dd></div>
+        </dl>
+      </article>
+
+      <article class="cap-deep" data-cat="border">
+        <div class="cap-meta">
+          <span class="idx">03 / CROSS-BORDER COORDINATION (US–MX)</span>
+          <div class="sys-tags"><span class="sys-tag">Pedimento</span><span class="sys-tag">Carta Porte 3.1</span><span class="sys-tag">CargoWise</span><span class="sys-tag">Broker Comms</span></div>
+        </div>
+        <h2 data-i18n="c3.t">Validate customs packets hours before freight reaches the border.</h2>
+        <p class="lead" data-i18n="c3.d">Built for Laredo, Nuevo Laredo, Monterrey, El Paso, and Bajío freight flows: cross-checks commercial invoices, packing lists, HS codes, RFCs, and Carta Porte data before trucks get stuck at inspection.</p>
+        <dl class="spec-dl">
+          <div><dt data-i18n="lbl.in">Inputs</dt><dd data-i18n="c3.in">Commercial invoices, packing lists, pedimento drafts, broker emails</dd></div>
+          <div><dt data-i18n="lbl.rules">Deterministic Rules</dt><dd data-i18n="c3.ru">Weight/value parity, tariff fraction match, mandatory annex checks</dd></div>
+          <div><dt data-i18n="lbl.gate">Human Gate</dt><dd data-i18n="c3.ga">Pre-border hold alert routed to customs coordinator and broker</dd></div>
+          <div><dt data-i18n="lbl.out">Output</dt><dd data-i18n="c3.out">Verified crossing packet with zero last-minute document gaps</dd></div>
+        </dl>
+      </article>
+
+      <article class="cap-deep" data-cat="billing">
+        <div class="cap-meta">
+          <span class="idx">04 / BACK-OFFICE &amp; FREIGHT BILLING AUDIT</span>
+          <div class="sys-tags"><span class="sys-tag">AP / AR</span><span class="sys-tag">EDI 210</span><span class="sys-tag">Rate Tables</span><span class="sys-tag">ERP</span></div>
+        </div>
+        <h2 data-i18n="c4.t">Audit every lane rate and accessorial automatically.</h2>
+        <p class="lead" data-i18n="c4.d">Compares every carrier invoice against contracted lane tariffs, fuel surcharges, and pre-approved accessorials—flagging overbilling and duplicate charges before AP releases payment.</p>
+        <dl class="spec-dl">
+          <div><dt data-i18n="lbl.in">Inputs</dt><dd data-i18n="c4.in">Carrier invoices, rate sheets, signed PODs, accessorial approvals</dd></div>
+          <div><dt data-i18n="lbl.rules">Deterministic Rules</dt><dd data-i18n="c4.ru">Contracted tariff lookup, fuel index math, duplicate invoice detection</dd></div>
+          <div><dt data-i18n="lbl.gate">Human Gate</dt><dd data-i18n="c4.ga">Overcharges routed to AP lead with evidence packet for dispute</dd></div>
+          <div><dt data-i18n="lbl.out">Output</dt><dd data-i18n="c4.out">Payment-ready ledger entries + dispute documentation</dd></div>
+        </dl>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap cta-band-in">
+    <div>
+      <h2 data-i18n="cta.h">Start with one bottleneck, not a 12-month overhaul.</h2>
+      <p class="lead" data-i18n="cta.p">In 30 minutes we map one live workflow and tell you plainly whether it justifies a 2–4 week pilot.</p>
+    </div>
+    <a class="btn btn-primary" href="audit.html" data-i18n="cta.primary">Request Audit</a>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap foot-in">
+    <span class="mono" data-i18n="foot.copy">© 2026 BlackCaliper · Operational AI for US &amp; Mexico Logistics.</span>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="capabilities.html" data-i18n="foot.cap">Capabilities</a>
+      <a href="how-it-works.html" data-i18n="foot.how">How It Works</a>
+      <a href="about.html" data-i18n="foot.about">About</a>
+      <a href="audit.html" data-i18n="foot.audit">Audit</a>
+    </nav>
+  </div>
+</footer>
+<script>window.PAGE_DICT = {
+  en:{},
+  es:{
+    "ey":"CAPACIDADES · QUÉ CONSTRUIMOS",
+    "h1":"Ejecución autónoma diseñada para logística en vivo.",
+    "sub":"Automatizamos los traspasos repetitivos y críticos entre tu ERP, WMS, TMS, portales EDI y correos diarios, bajo reglas deterministas y aprobación humana explícita.",
+    "f.all":"Todos los flujos (4)","f.docs":"01 · Documentos","f.disp":"02 · Despacho y excepciones","f.bord":"03 · Cruce US–MX","f.bill":"04 · Auditoría de fletes",
+    "lbl.in":"Entradas","lbl.rules":"Reglas deterministas","lbl.gate":"Compuerta humana","lbl.out":"Salida",
+    "c1.t":"Deja de recapturar órdenes, cartas porte y PODs a mano.",
+    "c1.d":"Cada orden de compra, factura comercial, packing list y comprobante de entrega se procesa, se cruza línea por línea contra tus registros actuales y escala solo cuando hay discrepancias.",
+    "c1.in":"PDFs, PODs escaneados, correos de transportistas, EDI 850/856",
+    "c1.ru":"SKU, tarimas, peso bruto y tolerancias de orden de compra",
+    "c1.ga":"Cualquier diferencia detiene el registro con evidencia lado a lado",
+    "c1.out":"Registro limpio en ERP/WMS o paquete estructurado de discrepancia",
+    "c2.t":"Detecta estadías y desvíos antes de que lleguen a la factura.",
+    "c2.d":"Monitoreo continuo en portales de transportistas, hilos de correo y avisos de andén para que tu equipo actúe sobre excepciones reales en lugar de perseguir estatus manuales.",
+    "c2.in":"Portales de transportistas, EDI 214, correo y WhatsApp operativo",
+    "c2.ru":"Contadores de tiempo libre, ventanas de cita y niveles de SLA",
+    "c2.ga":"Los avisos a clientes o transportistas esperan visto bueno del operador",
+    "c2.out":"Cola priorizada de excepciones + bitácora con sello de tiempo",
+    "c3.t":"Valida expedientes aduanales horas antes de llegar a frontera.",
+    "c3.d":"Pensado para corredores Laredo, Nuevo Laredo, Monterrey, El Paso y Bajío: cruza facturas, packing lists, fracciones, RFC y Carta Porte antes de que la unidad quede detenida.",
+    "c3.in":"Facturas comerciales, packing lists, pedimentos y correos con agencia",
+    "c3.ru":"Paridad de peso/valor, fracciones arancelarias y anexos obligatorios",
+    "c3.ga":"Alerta preventiva dirigida al coordinador de comercio exterior",
+    "c3.out":"Expediente verificado sin faltantes de último minuto en cruce",
+    "c4.t":"Audita cada tarifa pactada y cargo adicional automáticamente.",
+    "c4.d":"Compara cada factura de flete contra tus tarifas por ruta, combustible y cargos autorizados, detectando sobrecobros y duplicados antes de liberar pago en Cuentas por Pagar.",
+    "c4.in":"Facturas de transportistas, tarifarios, PODs y autorizaciones",
+    "c4.ru":"Tarifa contratada, ajuste de combustible y detección de duplicados",
+    "c4.ga":"Sobrecobros turnados a CxP con expediente listo para aclaración",
+    "c4.out":"Pólizas listas para pago + documentación de disputa",
+    "cta.h":"Empieza por un cuello de botella, no por una migración de 12 meses.",
+    "cta.p":"En 30 minutos mapeamos un flujo real y te decimos con claridad si justifica un piloto de 2 a 4 semanas."
+  }
+};</script>
+<script src="site.js"></script>
+</body>
+</html>

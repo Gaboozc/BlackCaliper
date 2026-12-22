@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="Request a 30-minute operational audit with BlackCaliper engineering. Leave with a 1-page workflow feasibility map and scoped 2-4 week shadow-mode pilot plan.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlackCaliper — Operational Audit & FAQ</title>
+<meta name="theme-color" content="#09090B">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "name": "BlackCaliper Operational Audit",
+  "url": "https://blackcaliper.com/audit",
+  "mainEntity": {
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type": "Question", "name": "Do we have to replace our ERP, WMS, or TMS?", "acceptedAnswer": {"@type": "Answer", "text": "No. BlackCaliper connects directly to your existing systems via API, EDI, SFTP, or structured document feeds."}},
+      {"@type": "Question", "name": "Can the AI modify live records without human approval?", "acceptedAnswer": {"@type": "Answer", "text": "Never during shadow mode. Even in production, every exception and write threshold is explicitly gated by your operations team."}},
+      {"@type": "Question", "name": "How do you handle data privacy and isolation?", "acceptedAnswer": {"@type": "Answer", "text": "Tenant-isolated environments with least-privilege credentials, zero training on client operational data, and immutable audit logs."}},
+      {"@type": "Question", "name": "How fast does a scoped pilot go live?", "acceptedAnswer": {"@type": "Answer", "text": "Shadow mode starts in week one; a scoped pilot with live accuracy benchmarks completes in two to four weeks."}}
+    ]
+  }
+}
+</script>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html" aria-label="BlackCaliper Home"><img src="assets/lockup-dark.svg" alt="BlackCaliper" height="30"></a>
+    <div class="nav-right">
+      <nav class="nav-links" aria-label="Primary">
+        <a href="capabilities.html" data-i18n="nav.cap">Capabilities</a>
+        <a href="how-it-works.html" data-i18n="nav.how">How It Works</a>
+        <a href="about.html" data-i18n="nav.about">About</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+      <a class="btn btn-nav btn-compact" href="audit.html" aria-current="page" data-i18n="nav.cta">Audit</a>
+    </div>
+  </div>
+</header>
+<main>
+
+<section class="page-hero" style="--hero-img:url('assets/ops-warehouse.jpg')">
+  <div class="wrap">
+    <div class="page-hero-in">
+      <p class="eyebrow" data-i18n="ey">ENGAGEMENT &amp; AUDIT · START HERE</p>
+      <h1 data-i18n="h1">One 30-minute operational audit. A clear 1-page plan.</h1>
+      <p class="lead" data-i18n="sub">No endless discovery retainers. We map one high-friction workflow across your existing systems, estimate real payback, and define an exact 2–4 week shadow-mode pilot.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="border-top:0">
+  <div class="wrap">
+    <div class="grid-3" style="margin-bottom:64px">
+      <article class="card">
+        <div class="card-head"><span class="idx">TIER 01</span><span class="pill pill-bone" data-i18n="t1.tag">FREE · 30 MIN</span></div>
+        <h3 data-i18n="t1.t">Operational Audit</h3>
+        <p data-i18n="t1.d">Working session with engineering on one live workflow (documents, dispatch, US–MX customs, or freight billing). You leave with a 1-page feasibility and ROI map—whether we work together or not.</p>
+      </article>
+      <article class="card" style="border-color:rgba(245,158,11,.42)">
+        <div class="card-head"><span class="idx">TIER 02</span><span class="pill pill-amber" data-i18n="t2.tag">FIXED SCOPE · 2–4 WKS</span></div>
+        <h3 data-i18n="t2.t">Scoped Shadow-Mode Pilot</h3>
+        <p data-i18n="t2.d">We build and deploy one production-grade autonomous workflow on top of your existing systems, starting read-only in shadow mode until it clears your operational accuracy bar.</p>
+      </article>
+      <article class="card">
+        <div class="card-head"><span class="idx">TIER 03</span><span class="pill pill-muted" data-i18n="t3.tag">ONGOING</span></div>
+        <h3 data-i18n="t3.t">Managed AI Operations</h3>
+        <p data-i18n="t3.d">Continuous monitoring, rule updates as carriers or rates change, SLA guarantees, and expansion to additional operational workflows on a predictable monthly cadence.</p>
+      </article>
+    </div>
+
+    <div class="audit-grid">
+      <div style="display:grid;gap:20px">
+        <p class="eyebrow" data-i18n="f.ey">REQUEST YOUR AUDIT</p>
+        <h2 data-i18n="f.h2">Tell us where manual handoffs hurt most.</h2>
+        <p class="lead" data-i18n="f.p">Four quick fields so our engineering team arrives prepared with concrete integration paths for your systems.</p>
+        <div class="card" style="margin-top:8px">
+          <span class="idx" data-i18n="f.inc">WHAT YOU RECEIVE</span>
+          <ul class="contrast-list">
+            <li><span class="dot-do"></span><span data-i18n="f.i1">30-minute engineering teardown of 1 operational workflow</span></li>
+            <li><span class="dot-do"></span><span data-i18n="f.i2">1-page feasibility &amp; read-only integration architecture map</span></li>
+            <li><span class="dot-do"></span><span data-i18n="f.i3">Fixed timeline &amp; scope if a 2–4 week pilot makes sense</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <form id="audit-form" novalidate style="display:grid;gap:16px">
+          <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="gclid"><input type="hidden" name="fbclid">
+          <div class="field">
+            <label for="f-name" data-i18n="l.name">Full name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="Alex Rivera" data-i18n-ph="ph.name">
+            <span class="err" id="err-name"></span>
+          </div>
+          <div class="field">
+            <label for="f-email" data-i18n="l.email">Work email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required placeholder="alex@company.com" data-i18n-ph="ph.email">
+            <span class="err" id="err-email"></span>
+          </div>
+          <div class="field">
+            <label for="f-company" data-i18n="l.comp">Company &amp; current systems (ERP / WMS / TMS)</label>
+            <input id="f-company" name="company" type="text" required placeholder="e.g. Norte Freight · NetSuite + CargoWise" data-i18n-ph="ph.comp">
+            <span class="err" id="err-company"></span>
+          </div>
+          <div class="field">
+            <label for="f-bot" data-i18n="l.bot">Primary operational bottleneck</label>
+            <select id="f-bot" name="bottleneck" required>
+              <option value="" data-i18n="o.0">Select one workflow…</option>
+              <option value="documents" data-i18n="o.1">Document intake &amp; reconciliation (PO / BOL / POD)</option>
+              <option value="dispatch" data-i18n="o.2">Dispatch tracking, detention &amp; carrier exceptions</option>
+              <option value="crossborder" data-i18n="o.3">US–MX cross-border customs &amp; Carta Porte pre-audit</option>
+              <option value="billing" data-i18n="o.4">Freight billing &amp; accessorial rate audit</option>
+            </select>
+            <span class="err" id="err-bottleneck"></span>
+          </div>
+          <button class="btn btn-primary" type="submit" style="width:100%" data-i18n="cta.primary">Request Audit</button>
+          <p class="mono" style="font-size:12px;color:var(--muted)" data-i18n="f.note">30 min · 1-page feasibility map · zero migration required</p>
+        </form>
+        <div class="form-ok" id="form-ok" role="status" aria-live="polite">
+          <span class="pill pill-pass" style="justify-self:start">RECEIVED</span>
+          <h3 data-i18n="ok.t">Audit request captured.</h3>
+          <p style="color:var(--text2);font-size:15px" data-i18n="ok.d">Our engineering team will review your systems and follow up within one business day with proposed 30-minute slots.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" data-i18n="q.ey">EXECUTIVE FAQ</p>
+      <div class="sec-title"><h2 data-i18n="q.h2">Direct answers for COOs and IT leads.</h2></div>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="true"><span data-i18n="q1">Do we have to replace or migrate our current ERP, WMS, or TMS?</span><span class="faq-icon">+</span></button>
+        <div class="faq-a open" data-i18n="a1">No. BlackCaliper mounts as an execution layer on top of your existing systems (SAP, NetSuite, Manhattan, CargoWise, EDI feeds, email, and spreadsheets). Your core database stays untouched.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false"><span data-i18n="q2">How do you prevent AI hallucinations from corrupting production records?</span><span class="faq-icon">+</span></button>
+        <div class="faq-a" data-i18n="a2">Every workflow starts in read-only shadow mode. Financial math, tariff checks, and tolerances run on deterministic code—not free-form prompts—and any anomaly pauses behind an explicit human approval gate.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false"><span data-i18n="q3">Is our operational or customs data used to train external AI models?</span><span class="faq-icon">+</span></button>
+        <div class="faq-a" data-i18n="a3">Never. Each client runs in an isolated boundary with zero external model training, strict role permissions, and an immutable SHA-256 audit log of every read and write.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false"><span data-i18n="q4">How fast can we see real results on a live workflow?</span><span class="faq-icon">+</span></button>
+        <div class="faq-a" data-i18n="a4">A scoped pilot takes 2 to 4 weeks from kickoff to shadow-mode validation on live documents or shipments—focused strictly on one measurable bottleneck.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap foot-in">
+    <span class="mono" data-i18n="foot.copy">© 2026 BlackCaliper · Operational AI for US &amp; Mexico Logistics.</span>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="capabilities.html" data-i18n="foot.cap">Capabilities</a>
+      <a href="how-it-works.html" data-i18n="foot.how">How It Works</a>
+      <a href="about.html" data-i18n="foot.about">About</a>
+      <a href="audit.html" data-i18n="foot.audit">Audit</a>
+    </nav>
+  </div>
+</footer>
+<script>window.PAGE_DICT = {
+  en:{},
+  es:{
+    "ey":"MODALIDADES Y DIAGNÓSTICO · EMPIEZA AQUÍ",
+    "h1":"Un diagnóstico operativo de 30 minutos. Un plan claro en 1 página.",
+    "sub":"Sin descubrimientos interminables. Mapeamos un flujo crítico sobre tus sistemas actuales, estimamos el retorno real y definimos un piloto acotado de 2 a 4 semanas en modo sombra.",
+    "t1.tag":"GRATIS · 30 MIN","t1.t":"Diagnóstico operativo","t1.d":"Sesión técnica con ingeniería sobre un flujo real (documentos, despacho, cruce US–MX o auditoría de fletes). Te llevas un mapa de viabilidad en 1 página.",
+    "t2.tag":"ALCANCE FIJO · 2–4 SEM","t2.t":"Piloto acotado en modo sombra","t2.d":"Construimos y desplegamos un flujo autónomo de nivel productivo sobre tus sistemas actuales, arrancando en solo-lectura hasta cumplir tu estándar.",
+    "t3.tag":"CONTINUO","t3.t":"Operación gestionada de IA","t3.d":"Monitoreo continuo, ajuste de reglas cuando cambian tarifas o transportistas, garantías de SLA y expansión gradual a nuevos flujos.",
+    "f.ey":"SOLICITA TU DIAGNÓSTICO","f.h2":"Cuéntanos dónde duelen más los traspasos manuales.","f.p":"Cuatro campos rápidos para que ingeniería llegue preparada con rutas concretas de integración para tus sistemas.",
+    "f.inc":"QUÉ RECIBES","f.i1":"Revisión técnica de 30 minutos sobre 1 flujo operativo real","f.i2":"Mapa de viabilidad e integración solo-lectura en 1 página","f.i3":"Alcance y cronograma fijo si un piloto de 2–4 semanas tiene sentido",
+    "l.name":"Nombre completo","l.email":"Correo corporativo","l.comp":"Empresa y sistemas actuales (ERP / WMS / TMS)","l.bot":"Principal cuello de botella operativo",
+    "ph.name":"Carlos Mendoza","ph.email":"carlos@empresa.com","ph.comp":"Ej. Logística Norte · NetSuite + CargoWise",
+    "o.0":"Selecciona un flujo…","o.1":"Ingesta y conciliación documental (OC / Carta Porte / POD)","o.2":"Seguimiento de despacho, estadías y excepciones","o.3":"Pre-auditoría aduanal US–MX y Carta Porte 3.1","o.4":"Auditoría de facturas de flete y cargos adicionales",
+    "f.note":"30 min · mapa de viabilidad en 1 página · cero migraciones",
+    "ok.t":"Solicitud de diagnóstico registrada.","ok.d":"Nuestro equipo de ingeniería revisará tus sistemas y te responderá en menos de un día hábil con horarios para la sesión de 30 minutos.",
+    "q.ey":"PREGUNTAS FRECUENTES","q.h2":"Respuestas directas para Dirección Operativa y TI.",
+    "q1":"¿Tenemos que reemplazar o migrar nuestro ERP, WMS o TMS actual?","a1":"No. BlackCaliper se monta como una capa de ejecución sobre tus sistemas actuales (SAP, NetSuite, Manhattan, CargoWise, EDI, correo y hojas de cálculo). Tu base central queda intacta.",
+    "q2":"¿Cómo evitan que alucinaciones de IA corrompan registros productivos?","a2":"Todo flujo arranca en modo sombra solo-lectura. Cálculos, tarifas y tolerancias corren sobre código determinista y cualquier anomalía se detiene tras una compuerta humana explícita.",
+    "q3":"¿Nuestros datos operativos o aduanales entrenan modelos externos?","a3":"Nunca. Cada cliente corre en un entorno aislado, sin entrenamiento de modelos externos y con bitácora inmutable SHA-256 de cada lectura y escritura.",
+    "q4":"¿Qué tan rápido vemos resultados reales en un flujo activo?","a4":"Un piloto acotado toma de 2 a 4 semanas desde el arranque hasta la validación en modo sombra sobre documentos o embarques reales."
+  }
+};</script>
+<script src="site.js"></script>
+</body>
+</html>

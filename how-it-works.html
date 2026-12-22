@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="How BlackCaliper deploys in read-only shadow mode first, moves to human-gated parallel pilots, and runs governed production with enterprise IT security controls.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlackCaliper — How It Works & Security</title>
+<meta name="theme-color" content="#09090B">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "BlackCaliper Shadow-Mode Deployment & Governance",
+  "provider": {"@type": "Organization", "name": "BlackCaliper", "url": "https://blackcaliper.com"},
+  "description": "Three-stage controlled rollout from read-only shadow mode to human-gated parallel pilot and governed production with least-privilege permissions and full audit logs."
+}
+</script>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html" aria-label="BlackCaliper Home"><img src="assets/lockup-dark.svg" alt="BlackCaliper" height="30"></a>
+    <div class="nav-right">
+      <nav class="nav-links" aria-label="Primary">
+        <a href="capabilities.html" data-i18n="nav.cap">Capabilities</a>
+        <a href="how-it-works.html" aria-current="page" data-i18n="nav.how">How It Works</a>
+        <a href="about.html" data-i18n="nav.about">About</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+      <a class="btn btn-nav btn-compact" href="audit.html" data-i18n="nav.cta">Audit</a>
+    </div>
+  </div>
+</header>
+<main>
+
+<section class="page-hero" style="--hero-img:url('assets/ops-warehouse.jpg')">
+  <div class="wrap">
+    <div class="page-hero-in">
+      <p class="eyebrow" data-i18n="ey">HOW IT WORKS · ARCHITECTURE &amp; GOVERNANCE</p>
+      <h1 data-i18n="h1">Shadow mode first. Production only when proven.</h1>
+      <p class="lead" data-i18n="sub">We never ask your team to rip out working software or trust a black box with live operations. Every system deploys in read-only shadow mode until it beats your operational bar.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="audit.html" data-i18n="cta.primary">Request Audit</a>
+        <a class="btn btn-secondary" href="capabilities.html" data-i18n="btn.cap">Explore Capabilities</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="border-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" data-i18n="p.ey">01 / DEPLOYMENT PHASES</p>
+      <div class="sec-title">
+        <h2 data-i18n="p.h2">Three controlled stages from audit to live autonomy.</h2>
+      </div>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <div class="card-head"><span class="idx">PHASE 01</span><span class="pill pill-muted">WEEK 1</span></div>
+        <h3 data-i18n="p1.t">Read-only Shadow Mode</h3>
+        <p data-i18n="p1.d">BlackCaliper connects to your existing ERP, WMS, TMS, or inbox in strictly read-only mode. It processes live orders and exceptions in parallel without writing a single production record.</p>
+      </article>
+      <article class="card">
+        <div class="card-head"><span class="idx">PHASE 02</span><span class="pill pill-amber">WEEKS 2–4</span></div>
+        <h3 data-i18n="p2.t">Human-Gated Parallel Pilot</h3>
+        <p data-i18n="p2.d">Your operators review structured outputs, approve or reject flagged exceptions in one click, and calibrate deterministic rules against real edge cases until accuracy meets your standard.</p>
+      </article>
+      <article class="card">
+        <div class="card-head"><span class="idx">PHASE 03</span><span class="pill pill-muted">ONGOING</span></div>
+        <h3 data-i18n="p3.t">Governed Production</h3>
+        <p data-i18n="p3.d">Approved workflows post cleanly into your core systems while exceptions, rate variances, and high-value actions remain locked behind explicit human sign-off and immutable logs.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" data-i18n="s.ey">02 / SECURITY &amp; IT GOVERNANCE</p>
+      <div class="sec-title">
+        <h2 data-i18n="s.h2">Engineered to pass IT and compliance review on day one.</h2>
+        <p class="lead" data-i18n="s.lead">Every deployment is isolated, auditable, and reversible—built for real operations teams, not open-ended chatbot experiments.</p>
+      </div>
+    </div>
+    <div class="grid-3">
+      <article class="card"><span class="idx">GOV · 01</span><h3 data-i18n="g1.t">Isolated Tenant Boundary</h3><p data-i18n="g1.d">Your documents, rate tables, and operational data stay strictly within your dedicated environment—never pooled with other clients.</p></article>
+      <article class="card"><span class="idx">GOV · 02</span><h3 data-i18n="g2.t">Zero Model Training on Your Data</h3><p data-i18n="g2.d">Contractually guaranteed: none of your invoices, manifests, or customer records are ever used to train external foundation models.</p></article>
+      <article class="card"><span class="idx">GOV · 03</span><h3 data-i18n="g3.t">Deterministic Guardrails</h3><p data-i18n="g3.d">Financial math, tariff lookups, and SLA thresholds run on explicit deterministic rules—never left to probabilistic guesswork.</p></article>
+      <article class="card"><span class="idx">GOV · 04</span><h3 data-i18n="g4.t">Human-in-the-Loop Gates</h3><p data-i18n="g4.d">Any variance above threshold, missing customs annex, or external message requires explicit operator approval before execution.</p></article>
+      <article class="card"><span class="idx">GOV · 05</span><h3 data-i18n="g5.t">Immutable Audit Trail</h3><p data-i18n="g5.d">Every input document, rule evaluation, operator approval, and ERP write is logged with cryptographic timestamps for full traceability.</p></article>
+      <article class="card"><span class="idx">GOV · 06</span><h3 data-i18n="g6.t">Zero Lock-In &amp; Fast Rollback</h3><p data-i18n="g6.d">Because BlackCaliper sits cleanly on top of your existing systems, disconnecting or pausing any workflow leaves your core software untouched.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap cta-band-in">
+    <div>
+      <h2 data-i18n="cta.h">Want to walk your IT lead through the architecture?</h2>
+      <p class="lead" data-i18n="cta.p">Book a 30-minute operational audit and we will map read-only integration paths for your current ERP, WMS, or TMS.</p>
+    </div>
+    <a class="btn btn-primary" href="audit.html" data-i18n="cta.primary">Request Audit</a>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap foot-in">
+    <span class="mono" data-i18n="foot.copy">© 2026 BlackCaliper · Operational AI for US &amp; Mexico Logistics.</span>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="capabilities.html" data-i18n="foot.cap">Capabilities</a>
+      <a href="how-it-works.html" data-i18n="foot.how">How It Works</a>
+      <a href="about.html" data-i18n="foot.about">About</a>
+      <a href="audit.html" data-i18n="foot.audit">Audit</a>
+    </nav>
+  </div>
+</footer>
+<script>window.PAGE_DICT = {
+  en:{},
+  es:{
+    "ey":"CÓMO TRABAJAMOS · ARQUITECTURA Y GOBIERNO",
+    "h1":"Modo sombra primero. Producción solo cuando se comprueba.",
+    "sub":"Nunca te pedimos cambiar software que ya funciona ni confiar tu operación a una caja negra. Cada flujo entra en modo sombra solo-lectura hasta superar tu estándar operativo.",
+    "btn.cap":"Ver capacidades",
+    "p.ey":"01 / FASES DE DESPLIEGUE","p.h2":"Tres etapas controladas del diagnóstico a la autonomía en vivo.",
+    "p1.t":"Modo sombra solo-lectura","p1.d":"Conectamos con tu ERP, WMS, TMS o bandeja en modo estrictamente solo-lectura. Procesamos órdenes y excepciones reales en paralelo sin modificar un solo registro productivo.",
+    "p2.t":"Piloto paralelo con aprobación humana","p2.d":"Tu equipo revisa salidas estructuradas, aprueba o corrige excepciones en un clic y calibra reglas deterministas con casos reales hasta cumplir tu precisión objetivo.",
+    "p3.t":"Producción gobernada","p3.d":"Los flujos validados escriben limpiamente en tus sistemas base mientras desviaciones de tarifa y acciones sensibles quedan protegidas por aprobación humana y bitácora.",
+    "s.ey":"02 / SEGURIDAD Y GOBIERNO TI","s.h2":"Diseñado para pasar revisión de TI y cumplimiento desde el día uno.",
+    "s.lead":"Cada despliegue es aislado, auditable y reversible; hecho para equipos de operación real, no para experimentos con chatbots.",
+    "g1.t":"Entorno aislado por cliente","g1.d":"Tus documentos, tarifarios y datos operativos permanecen en un entorno dedicado, sin mezclarse jamás con otros clientes.",
+    "g2.t":"Cero entrenamiento con tus datos","g2.d":"Garantizado por contrato: ninguna factura, pedimento o registro de tu operación se usa para entrenar modelos externos.",
+    "g3.t":"Reglas deterministas explícitas","g3.d":"Cálculos financieros, tarifas y umbrales de SLA corren sobre lógica determinista verificable, nunca por estimación probabilística.",
+    "g4.t":"Compuertas de supervisión humana","g4.d":"Cualquier variación fuera de tolerancia, anexo faltante o aviso externo requiere visto bueno explícito antes de ejecutarse.",
+    "g5.t":"Bitácora inmutable de auditoría","g5.d":"Cada documento, regla evaluada, aprobación y escritura en ERP queda registrada con sello criptográfico para trazabilidad completa.",
+    "g6.t":"Cero atadura y rollback inmediato","g6.d":"Al montarse encima de tus sistemas actuales, pausar o desconectar cualquier flujo deja tu operación base intacta.",
+    "cta.h":"¿Quieres revisar la arquitectura con tu líder de TI?",
+    "cta.p":"Agenda un diagnóstico de 30 minutos y mapeamos la integración en solo-lectura con tu ERP, WMS o TMS actual."
+  }
+};</script>
+<script src="site.js"></script>
+</body>
+</html>
